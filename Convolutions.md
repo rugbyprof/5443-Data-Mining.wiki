@@ -39,5 +39,5 @@ This usually fixes the problems that might arise.
 ### Summary
 You learned a powerful technique that can be used for a lot of different purposes. We'll see a few of those next.
 
-<sup>**References:**</sup>
+<sup>**References:**</sup><br>
 <sup>Source: http://aishack.in/tutorials/convolutions/</sup>
