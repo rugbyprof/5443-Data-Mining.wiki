@@ -1,1 +1,3 @@
-Feel Free to add terms!!
+Welcome to the 5443-Data-Mining wiki! 
+
+Feel free to add your terms!!
