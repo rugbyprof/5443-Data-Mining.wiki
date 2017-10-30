@@ -1,7 +1,7 @@
 **Machine Learning Terms**
 
 * [[Convolutional Neural Net]]
-    * [[Convolution]]
+    * [[Convolutions]]
 
 * [[Convergence]]
 * [[Normalized Initialization]]
