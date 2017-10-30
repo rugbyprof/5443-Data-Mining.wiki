@@ -10,6 +10,7 @@ The convolution kernel is a small matrix. This matrix has numbers in each cell a
 ![](http://aishack.in/static/img/tut/conv-kernel.jpg)
 
 This kernel slides over an image and does its thing. The "anchor" point is used to determine the position of the kernel with respect to the image.
+A
 
 ### The transformation
 The anchor point starts at the top-left corner of the image and moves over each pixel sequentially. At each position, the kernel overlaps a few pixels on the image. Each overlapping pair of numbers is multiplied and added. Finally, the value at the current position is set to this sum.
