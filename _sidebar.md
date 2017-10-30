@@ -6,6 +6,6 @@
 * [[Convergence]]
 * [[Normalized Initialization]]
 * [[etc]]
-
+*[[try]]
 * [[Network Depth]]
 
