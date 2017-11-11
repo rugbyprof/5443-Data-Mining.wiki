@@ -17,7 +17,16 @@ ResNet-50 | 24.7% | 7.8%
 ResNet-101 | 23.6% | 7.1%
 ResNet-152 | 23.0% | 6.7%
 ### 1.Degradation.
+When deeper networks are able to start converging, a
+degradation problem has been exposed: with the network
+depth increasing, accuracy gets saturated (which might be
+unsurprising) and then degrades rapidly. Unexpectedly,
+such degradation is not caused by overfitting, and adding
+more layers to a suitably deep model leads to higher training
+error.
 ### 2.Residual Representations.
+![](http://img.blog.csdn.net/20160702144046956?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQv/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
+Let us consider H(x) as an underlying mapping to be fit by a few stacked layers (not necessarily the entire net), with x denoting the inputs to the first of these layers. If one hypothesizes that multiple nonlinear layers can asymptotically approximate complicated functions2 , then it is equivalent to hypothesize that they can asymptotically approximate the residual functions, i.e., H(x) − x (assuming that the input and output are of the same dimensions). So rather than expect stacked layers to approximate H(x), we explicitly let these layers approximate a residual function F(x) := H(x) − x. The original function thus becomes F(x)+x. Although both forms should be able to asymptotically approximate the desired functions (as hypothesized), the ease of learning might be different.
 ### 3.Shortcut Connections.
 ### 4.Layers of Resnet.
 Residual nets with a depth of up to 152 layers—8×deeper than VGG nets [40] but still having lower complexity
