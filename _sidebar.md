@@ -8,4 +8,6 @@
 * [[etc]]
 * [[try]]
 * [[Network Depth]]
+* [[GoogleNet]]
+
 
