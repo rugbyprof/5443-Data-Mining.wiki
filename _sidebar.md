@@ -11,7 +11,7 @@
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
     * [[Result on ImageNet]]
-    * [[Convolutions]]
+    * [[1.Degradation.]]
     * [[Convolutions]]
     * [[Convolutions]]
 
