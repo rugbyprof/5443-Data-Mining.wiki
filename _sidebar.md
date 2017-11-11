@@ -10,9 +10,6 @@
 * [[Network Depth]]
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
-    * [[Result on ImageNet]]
-    * [[1.Degradation.]]
-    * [[Convolutions]]
-    * [[Convolutions]]
+   
 
 
