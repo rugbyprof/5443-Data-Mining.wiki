@@ -10,7 +10,7 @@
 * [[Network Depth]]
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
-    * [[Convolutions]]
+    * [[Result on ImageNet]]
     * [[Convolutions]]
     * [[Convolutions]]
     * [[Convolutions]]
