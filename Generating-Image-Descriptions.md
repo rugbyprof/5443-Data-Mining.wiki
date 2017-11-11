@@ -1,8 +1,8 @@
-**### Amazon Mechanical Turk**
+**####### Amazon Mechanical Turk**
 Amazon Mechanical Turk (MTurk) is a crowdsourcing Internet marketplace enabling individuals and businesses to coordinate the use of human intelligence to perform tasks that computers are currently unable to do. It is one of the sites of Amazon Web Services, and is owned by Amazon.
 https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk
 
-**### Recursive Neural Network**
+**###### Recursive Neural Network**
 A Recursive neural network  is a kind of deep neural network created by applying the same set of weights recursively over a structure, to produce a structured prediction over variable-size input structures, or a scalar prediction on it, by traversing a given structure in topological order. These have been successful, for instance, in learning sequence and tree structures in natural language processing, mainly phrase and sentence continuous representations based on word embedding. These have first been introduced to learn distributed representations of structure, such as logical terms.
 https://en.wikipedia.org/wiki/Recursive_neural_network
 
