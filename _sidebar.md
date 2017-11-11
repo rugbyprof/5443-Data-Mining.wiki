@@ -11,5 +11,6 @@
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
 * [[ZF Net]]
+* [[Alexnet]]
 
 
