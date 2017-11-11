@@ -7,7 +7,7 @@
 	year = {2015}
 }
 ```
-### Result
+### Result on ImageNet
 ![](https://cloud.githubusercontent.com/assets/11435359/13046277/e904c04c-d412-11e5-9260-efc5b8301e2f.jpg)
 ### 1.Degradation.
 ### 2.Residual Representations.
