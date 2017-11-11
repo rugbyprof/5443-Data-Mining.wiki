@@ -6,7 +6,8 @@
 	journal = {arXiv preprint arXiv:1512.03385},
 	year = {2015}
 }
-```
+```# Deep neural network
+A deep neural network (DNN) is an ANN with multiple hidden layers between the input and output layers.DNN architectures generate compositional models where the object is expressed as a layered composition of primitives.The extra layers enable composition of features from lower layers, potentially modeling complex data with fewer units than a similarly performing shallow network.
 ### Result on ImageNet
 ![](https://cloud.githubusercontent.com/assets/11435359/13046277/e904c04c-d412-11e5-9260-efc5b8301e2f.jpg)
 
