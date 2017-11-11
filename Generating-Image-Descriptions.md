@@ -34,13 +34,13 @@ These are similar to Bidirectional RNNs, only that we now have multiple layers p
  
 http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
 
-**METEOR score -** **Metric for Evaluation of Translation with Explicit Ordering**
+**METEOR score -Metric for Evaluation of Translation with Explicit Ordering**
 
 This a metric for the evaluation of machine translation output. The metric is based on the harmonic mean of unigram precision and recall, with recall weighted higher than precision. It also has several features that are not found in other metrics, such as stemming and synonymy matching, along with the standard exact word matching.
 https://en.wikipedia.org/wiki/METEOR
 
 
-**BLEU score-** **bilingual evaluation understudy**
+**BLEU score-bilingual evaluation understudy**
 
 This an algorithm for evaluating the quality of text which has been machine-translated from one natural language to another. Quality is considered to be the correspondence between a machine's output and that of a human.
 https://en.wikipedia.org/wiki/BLEU
@@ -55,21 +55,21 @@ https://en.wikipedia.org/wiki/ArXiv
 These are trained to predict both in the positive and negative time directions simultaneously, they do this by connecting two hidden layers of opposite directions to the same output. By this structure, the output layer can get information from past and future states. E.g. in handwriting recognition, the performance can be enhanced by knowledge of the letters located before and after the current letter.
 https://en.wikipedia.org/wiki/Bidirectional_recurrent_neural_networks
 
-**MSCOCO –** Microsoft Common objects in context.
+**MSCOCO –**Microsoft Common objects in context.
 
-**Multimodal embedding **
+**Multimodal embedding**
 
  Form of training in which multiple modes of input/output are used. E.g. using text labels and images to    train a network.
 
-**Inter-modal relationships **
+**Inter-modal relationships**
 
 Relationship between two different entities.
 
- **RCNN **
+ **RCNN**
 
 Region convolutional neural network. A form of neural network that identifies objects in images by extracting different regions of the image and then passing them all into a large convolution neural network which classifies each of the regions.
 
-**Parse Tree **
+**Parse Tree**
 
 It is an ordered, rooted tree that represents the syntactic structure of a string according to some context-free grammar.
 
@@ -78,11 +78,11 @@ It is an ordered, rooted tree that represents the syntactic structure of a strin
  Markov network or undirected graphical model is a set of random variables having a Markov property described by an undirected graph. In other words, a random field is said to be Markov random field if it satisfies Markov properties. Pairwise Markov property, Local Markov property, Global Markov property.
 https://en.wikipedia.org/wiki/Markov_random_field
 
-**###Stochastic gradient descent (SGD)**
+**Stochastic gradient descent (SGD)**
 
 This also known as incremental gradient descent, is a stochastic approximation of the gradient descent optimization and iterative method for minimizing an objective function that is written as a sum of differentiable functions. In other words, SGD tries to find minima or maxima by iteration.
 
-**###RMSProp **
+**RMSProp**
 
 (Root Mean Square Propagation) is also a method in which the learning rate is adapted for each of the parameters. The idea is to divide the learning rate for a weight by a running average of the magnitudes of recent gradients for that weight. So, first the running average is calculated in terms of means square.
 https://en.wikipedia.org/wiki/Stochastic_gradient_descent#RMSProp
