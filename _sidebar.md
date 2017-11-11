@@ -10,6 +10,6 @@
 * [[Network Depth]]
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
-   
+* [[ZF Net]]
 
 
