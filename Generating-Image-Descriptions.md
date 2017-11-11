@@ -1,16 +1,20 @@
-**####### Amazon Mechanical Turk**
+**#Amazon Mechanical Turk**
+
 Amazon Mechanical Turk (MTurk) is a crowdsourcing Internet marketplace enabling individuals and businesses to coordinate the use of human intelligence to perform tasks that computers are currently unable to do. It is one of the sites of Amazon Web Services, and is owned by Amazon.
 https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk
 
-**###### Recursive Neural Network**
+** #Recursive Neural Network**
+
 A Recursive neural network  is a kind of deep neural network created by applying the same set of weights recursively over a structure, to produce a structured prediction over variable-size input structures, or a scalar prediction on it, by traversing a given structure in topological order. These have been successful, for instance, in learning sequence and tree structures in natural language processing, mainly phrase and sentence continuous representations based on word embedding. These have first been introduced to learn distributed representations of structure, such as logical terms.
 https://en.wikipedia.org/wiki/Recursive_neural_network
 
-**### LSTM (Long short-term memory)**
+** LSTM (Long short-term memory)**
+
 LSTMs don’t have a fundamentally different architecture from RNNs, but they use a different function to compute the hidden state. An LSTM block is composed of four main components: a cell, an input gate, an output gate and a forget gate. The memory in LSTMs are called cells and these cells decide what to keep in memory. They then combine the previous state, the current memory, and the input. Each of the three gates can be thought as a "conventional" artificial neuron, they compute an activation of a weighted sum. Intuitively, they can be thought as regulators of the flow of values that goes through the connections of the LSTM; hence the denotation "gate". There are connections between these gates and the cell. Some of the connections are recurrent, some of them are not.
 http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
 
-**### CNN (convolutional neural network)**
+** CNN (convolutional neural network)**
+
 A convolutional neural network is a class of deep, feed-forward artificial neural networks that has successfully been applied to analyzing visual imagery. CNNs use a variation of multilayer perceptron’s designed to require minimal preprocessing. They are also known as shift invariant or space invariant artificial neural networks (SIANN), based on their shared-weights architecture and translation invariance characteristics. Convolutional networks were inspired by biological processes in which the connectivity pattern between neurons is inspired by the organization of the animal visual cortex. CNNs use relatively little pre-processing compared to other image classification algorithms. This means that the network learns the filters that in traditional algorithms were hand-engineered. This independence from prior knowledge and human effort in feature design is a major advantage. They have applications in image and video recognition, recommender systems and natural language processing.
 https://en.wikipedia.org/wiki/Recursive_neural_network
 
