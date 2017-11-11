@@ -12,6 +12,6 @@
 * [[Microsoft ResNet]]
 * [[ZF Net]]
 * [[Alexnet]]
-[[Generating Image Description]]
+*[[Generating Image Descriptions]]
 
 
