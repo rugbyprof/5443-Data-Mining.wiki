@@ -9,5 +9,6 @@
 * [[try]]
 * [[Network Depth]]
 * [[GoogleNet]]
+* [[Microsoft ResNet]]
 
 
