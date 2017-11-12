@@ -13,5 +13,5 @@
 * [[ZF Net]]
 * [[Alexnet]]
 * [[Generating Image Descriptions]]
-
+* [[Spatial Transformer Networks]]
 
