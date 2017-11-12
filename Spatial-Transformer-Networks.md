@@ -1,3 +1,3 @@
 ### Spatial Transformer Networks
 
-Spatial Transformer Networks (STN) is a differentiable module that can be inserted anywhere in ConvNet(CNN's) architecture to increase its geometric invariance. It effectively gives the network the ability to spatially transform_(Operations Such as Scaling, Rotation)_ feature maps at no extra data or supervision cost.
+Spatial Transformer Networks (STN) is a differentiable module that can be inserted anywhere in ConvNet(CNN's) architecture to increase its geometric invariance. It effectively gives the network the ability to spatially transform _(Operations Such as Scaling, Rotation)_ feature maps at no extra data or supervision cost.
