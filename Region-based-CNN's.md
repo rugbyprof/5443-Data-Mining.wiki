@@ -2,6 +2,8 @@
 A region of interest (ROI) is a portion of an image that you want to filter or perform some other operation on.
 ### Region proposal Algorithm
 Region proposal algorithms identify prospective objects in an image using segmentation. In segmentation, we group adjacent regions which are similar to each other based on some criteria such as color, texture etc
+### Sliding Window
+In the context of computer vision , a sliding window is rectangular region of fixed width and height that “slides” across an image.For each of these windows, we would normally take the window region and apply an image classifier to determine if the window has an object that interests us.
 ### Selective search
 Selective Search is a region proposal algorithm used in object detection. It is designed to be fast with a very high recall. It is based on computing hierarchical grouping of similar regions based on color, texture, size and shape compatibility.
 ### Support Vector Machines(SVM)
