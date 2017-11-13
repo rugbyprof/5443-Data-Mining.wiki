@@ -42,14 +42,5 @@ The goal of spatial transformers is to add to your base network a layer able to 
 
 <a href="https://ibb.co/bA60oG"><img src="https://preview.ibb.co/gRSUhb/Capture.png" alt="Capture" border="0"></a><br />
 
-The above are the 2 different transformation examples 
-
-### Deep Stacking
-
-<a href="https://ibb.co/b4Oycb"><img src="https://preview.ibb.co/nGgjHb/Captureg.png" alt="Captureg" border="0"></a>
-
-Each Time Image gets more filtered as it goes thru more CNN's and get's smaller as it goes thru pooling
-
-<a href="https://ibb.co/h8a3cb"><img src="https://preview.ibb.co/crDZiG/Capture2.png" alt="Capture2" border="0"></a>
-
-Deep STacking In STN's it doesn't matter if it's placed alternative or in parllel
+### MNIST
+The MNIST database (Modified National Institute of Standards and Technology database) is a large database of handwritten digits that is commonly used for training various image processing systems. The database is also widely used for training and testing in the field of machine learning.
