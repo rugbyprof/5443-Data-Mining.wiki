@@ -1,7 +1,19 @@
+## What are Convolutional Neural Networks?
+In machine learning, a convolutional neural network (CNN, or Conv Net) is a class of deep, feed-forward artificial neural networks that has successfully been applied to analyzing visual imagery. CNNs use a variation of multilayer perceptron’s designed to require minimal preprocessing.
+ 
+Reference: https://en.wikipedia.org/wiki/Convolutional_neural_network
+
+
 ## What are Deconvolutional networks?
 Deconvolutional networks (De Conv Nets) have been proposed to visualize image patterns that strongly activate any given neuron in a Convolutional Neural Networks and therefore shed some light on the Convolutional Neural Networks structure. However, the De Conv Net construction is partially heuristic and so are the corresponding visualizations.
 
 Reference: https://www.robots.ox.ac.uk/~vedaldi/assets/pubs/mahendran16salient.pdf 
+
+## What is Rectified linear function?
+The rectifier function is an activation function f(x) = Max(0, x) which can be used by neurons just like any other activation function, a node using the rectifier activation function is called a ReLu node.
+
+Reference: https://stackoverflow.com/questions/27319931/relu-and-dropout-in-cnn 
+
 
 ## What is Unpooling? 
 In the convnet, the max pooling operation is non-invertible, however we can obtain an approximate inverse by recording the locations of the maxima within each pooling region in a set of switch variables. In the de conv net, the Unpooling operation uses these switches to place the reconstructions from the layer above into appropriate locations, preserving the structure of the stimulus.
@@ -22,6 +34,13 @@ Reference: https://www.quora.com/What-is-max-pooling-in-convolutional-neural-net
 Dropout is a regularization technique for reducing overfitting in neural networks by preventing complex co-adaptations on training data. It is a very efficient way of performing model averaging with neural networks. The term "dropout" refers to dropping out units (both hidden and visible) in a neural network.
 
 Reference: https://en.wikipedia.org/wiki/Dropout_(neural_networks)
+
+
+##What is Stochastic Gradient Descent?
+Stochastic gradient descent (often shortened to SGD), also known as incremental gradient descent, is a stochastic approximation of the gradient descent optimization and iterative method for minimizing an objective function that is written as a sum of differentiable functions. In other words, SGD tries to find minima or maxima by iteration.
+
+Reference: https://en.wikipedia.org/wiki/Stochastic_gradient_descent 
+
 
 ## What is a epoch?
 Measure of the number of times all of the training vectors are used once to update the weights.
