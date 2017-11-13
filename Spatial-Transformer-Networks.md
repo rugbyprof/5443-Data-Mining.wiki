@@ -43,3 +43,8 @@ The goal of spatial transformers is to add to your base network a layer able to 
 <a href="https://ibb.co/bA60oG"><img src="https://preview.ibb.co/gRSUhb/Capture.png" alt="Capture" border="0"></a><br />
 
 The above are the 2 different transformation examples 
+
+### Deep Stacking
+
+Implementing 2 or more STN's in a network pipeline is called deep stacking doesn't matter if it's placed alternative or in parllel
+<a href="https://ibb.co/h8a3cb"><img src="https://preview.ibb.co/crDZiG/Capture2.png" alt="Capture2" border="0"></a>
