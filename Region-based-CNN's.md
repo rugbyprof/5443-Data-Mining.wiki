@@ -8,3 +8,5 @@ Selective Search is a region proposal algorithm used in object detection. It is 
 In machine learning, support vector machines(SVM's) are supervised learning models with associated learning algorithms that analyze data used for classification and regression analysis. 
 ### PASCAL VOC Challenge
 The Pascal Visual Object Classes (VOC) challenge is a benchmark in visual object category recognition and detection, providing the vision and machine learning communities with a standard dataset of images and annotation, and standard evaluation procedures.
+###Caffe (software)
+Caffe is a deep learning framework, originally developed at UC Berkeley.Caffe supports many different types of deep learning architectures geared towards image classification and image segmentation. It supports CNN, RCNN, LSTM and fully connected neural network designs.
