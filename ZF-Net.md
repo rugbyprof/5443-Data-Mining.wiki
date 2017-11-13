@@ -21,4 +21,11 @@ Reference: https://www.quora.com/What-is-max-pooling-in-convolutional-neural-net
 ## What is a Dropout?
 Dropout is a regularization technique for reducing overfitting in neural networks by preventing complex co-adaptations on training data. It is a very efficient way of performing model averaging with neural networks. The term "dropout" refers to dropping out units (both hidden and visible) in a neural network.
 
-Reference: https://en.wikipedia.org/wiki/Dropout_(neural_networks) 
+Reference: https://en.wikipedia.org/wiki/Dropout_(neural_networks)
+
+## What is a epoch?
+o	Measure of the number of times all of the training vectors are used once to update the weights.
+o	For batch training, all of the training samples pass through the learning algorithm simultaneously in one epoch before weights are updated.
+o	For sequential training, all of the weights are updated after each training vector is sequentially passed through the training algorithm.
+
+Reference: http://www.ritchieng.com/machine-learning/deep-learning/tensorflow/deep-neural-nets/ 
