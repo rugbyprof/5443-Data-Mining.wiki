@@ -14,3 +14,7 @@ The Pascal Visual Object Classes (VOC) challenge is a benchmark in visual object
 Caffe is a deep learning framework, originally developed at UC Berkeley.Caffe supports many different types of deep learning architectures geared towards image classification and image segmentation. It supports CNN, RCNN, LSTM and fully connected neural network designs.
 ### Intersection over Union(IoU)
 Intersection over Union is an evaluation metric used to measure the accuracy of an object detector on a particular dataset.
+### histogram of oriented gradients (HOG)
+The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image. This method is similar to that of edge orientation histograms, scale-invariant feature transform descriptors, and shape contexts, but differs in that it is computed on a dense grid of uniformly spaced cells and uses overlapping local contrast normalization for improved accuracy.
+### scale-invariant feature transform (SIFT )
+The scale-invariant feature transform (SIFT) is a thing in computer vision to detect and describe local features in images
