@@ -33,4 +33,9 @@ The most common form is a pooling layer with filters of size 2x2 applied with a 
 
 http://cs231n.github.io/convolutional-networks/
 
+### What is dropouts for Regularization in Neural networks
 
+Dropout is a technique where randomly selected neurons are ignored during training. They are “dropped-out” randomly. This means that their contribution to the activation of downstream neurons is temporally removed on the forward pass and any weight updates are not applied to the neuron on the backward pass.
+You can imagine that if neurons are randomly dropped out of the network during training, that other neurons will have to step in and handle the representation required to make predictions for the missing neurons. This is believed to result in multiple independent internal representations being learned by the network
+
+https://machinelearningmastery.com/dropout-regularization-deep-learning-models-keras/
