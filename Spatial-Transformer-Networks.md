@@ -51,4 +51,5 @@ The above are the 2 different transformation examples
 Each Time Image gets more filtered as it goes thru more CNN's and get's smaller as it goes thru pooling
 
 <a href="https://ibb.co/h8a3cb"><img src="https://preview.ibb.co/crDZiG/Capture2.png" alt="Capture2" border="0"></a>
+
 Deep STacking In STN's it doesn't matter if it's placed alternative or in parllel
