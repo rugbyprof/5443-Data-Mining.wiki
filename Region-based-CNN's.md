@@ -18,3 +18,5 @@ Intersection over Union is an evaluation metric used to measure the accuracy of 
 The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image. This method is similar to that of edge orientation histograms, scale-invariant feature transform descriptors, and shape contexts, but differs in that it is computed on a dense grid of uniformly spaced cells and uses overlapping local contrast normalization for improved accuracy.
 ### scale-invariant feature transform (SIFT )
 The scale-invariant feature transform (SIFT) is a thing in computer vision to detect and describe local features in images
+### Neocognitron
+The neocognitron is a hierarchical, multilayered artificial neural network proposed by Kunihiko Fukushima in the 1980s. It has been used for handwritten character recognition and other pattern recognition tasks, and served as the inspiration for convolutional neural networks
