@@ -12,6 +12,12 @@ The convnet uses relu non-linearities, which rectify the feature maps thus ensur
 ## What is Filtering?
 The convnet uses learned filters to convolve the feature maps from the previous layer. To invert this, the de conv net uses transposed versions of the same filters, but applied to the rectified maps, not the output of the layer beneath. In practice this means flipping each filter vertically and horizontally.
 
+## What is Max Pooling?
+Max pooling is a sample-based discretization process. The objective is to down-sample an input representation (image, hidden-layer output matrix, etc.), reducing its dimensionality and allowing for assumptions to be made about features contained in the sub-regions binned.
+
+Reference: https://www.quora.com/What-is-max-pooling-in-convolutional-neural-networks
+
+
 ## What is a Dropout?
 Dropout is a regularization technique for reducing overfitting in neural networks by preventing complex co-adaptations on training data. It is a very efficient way of performing model averaging with neural networks. The term "dropout" refers to dropping out units (both hidden and visible) in a neural network.
 
