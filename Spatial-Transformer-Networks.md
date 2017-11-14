@@ -43,14 +43,4 @@ The goal of spatial transformers is to add to your base network a layer able to 
 
 <a href="https://ibb.co/bA60oG"><img src="https://preview.ibb.co/gRSUhb/Capture.png" alt="Capture" border="0"></a><br />
 ___
-### Affine Transformation
-An affine transformation is any transformation that preserves collinearity (i.e., all points lying on a line initially still lie on a line after transformation) and ratios of distances (e.g., the midpoint of a line segment remains the midpoint after transformation)
-Reference:http://mathworld.wolfram.com/AffineTransformation.html
-___
-### MNIST
-The MNIST database (Modified National Institute of Standards and Technology database) is a large database of handwritten digits that is commonly used for training various image processing systems. The database is also widely used for training and testing in the field of machine learning.
-Reference:https://en.wikipedia.org/wiki/MNIST_database
-___
-### BackPropagation
-Backpropagation is a method used in artificial neural networks to calculate the error contribution of each neuron after a batch of data (in image recognition, multiple images) is processed. It is a special case of an older and more general technique called automatic differentiation.
-Reference:https://en.wikipedia.org/wiki/Backpropagation
+
