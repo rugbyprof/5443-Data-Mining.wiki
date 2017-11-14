@@ -14,4 +14,7 @@
 * [[Alexnet]]
 * [[Generating Image Descriptions]]
 * [[Spatial Transformer Networks]]
+    * [[Affine Transformation]]
+    * [[MNIST]]
+    * [[Backpropagation]]
 * [[Region based CNN's]]
