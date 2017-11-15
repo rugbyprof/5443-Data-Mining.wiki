@@ -17,4 +17,7 @@
     * [[Affine Transformation]]
     * [[MNIST]]
     * [[Backpropagation]]
+    * [[Key features of STN]]
+    * [[Components of STN]]
+    * [[Goal of STN]]
 * [[Region based CNN's]]
