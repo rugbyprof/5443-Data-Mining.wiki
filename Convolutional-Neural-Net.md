@@ -1,0 +1,2 @@
+### Convolutional Neural Network (CNN, or ConvNet)
+CNN is a class of deep, feed-forward artificial neural networks that has successfully been applied to analyze visual imagery. ConvNets have been successful in identifying objects, traffic signs, and faces.  It is also able to recognize scenes and the system is able to suggest relevant captions.  
