@@ -48,15 +48,15 @@ Fully Connected layer uses these features for classifying the input image into v
 ## Difference between a convolution layer and a fully-connected layer
 Convolutional layers just "slide" the same filters across the input, so it can basically deal with input of an arbitrary spatial size. While Fully connected layers can only deal with input of a fixed size, because it requires a certain amount of parameters to "fully connect" the input and output.
 
-
- 
+## Architecture Explanation
+   ![Architecture explanation of Alexnet](https://www.analyticsvidhya.com/wp-content/uploads/2016/03/fig-8.png) 
 
 # GPU
 In 1980s, CPU was used for training a neural network. To speed up the training GPU's are used in Alexnet. A single GTX 580 GPU has only 3GB of memory, which limits the maximum size of the networks.We spread the net across two GPUs. Current GPUs are particularly well-suited because the work can be done parallely.  
 
 # Local Response Normalization
 This encourage different convolution kernels to learn different features. A kernel is a “matrix” applied on a square area of pixels. Each entry in the matrix multiplies the pixel under it, then the neuron sums up everything, applies the offset, and passes it through the non-linearity. When two kernels have very similar matrices, it will detect similar features and this reduces the expressiveness of the network. 
-Equation:
+Equation:![](http://yeephycho.github.io/blog_img/local_response_normalization.jpg)
 This first imposes an order to the kernels and looks at n adjacent kernels. 
 For each kernel, the equation inhibits an entry in the matrix if the adjacent kernels have a high value in that same entry. This scheme aids generalization.  
 
