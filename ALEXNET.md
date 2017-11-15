@@ -12,9 +12,6 @@ This makes the top five guesses about the image label.
 # Normalization
 As the dataset contains variable resolution images but system requires a constant input dimensionality. So normalization is done by down-sampling the images to a fixed resolution of 256 × 256.  
 
-# Convolutional Neural Network (CNN, or ConvNet)
-CNN is a class of deep, feed-forward artificial neural networks that has successfully been applied to analyze visual imagery. ConvNets have been successful in identifying objects, traffic signs, and faces.  It is also able to recognize scenes and the system is able to suggest relevant captions.  
-
 # Alexnet
 AlexNet is the first deep architecture which was introduced by one of the pioneers in deep learning – Geoffrey Hinton and his colleagues. This is the name of a convolutional neural network, which was originally written in CUDA to run with GPU support. Alexnet won the difficult ImageNet Large Scale Visual Recognition Challenge (ILSVRC) in 2012 by a large margin which was a significant breakthrough.  
 https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf
@@ -52,8 +49,7 @@ Fully Connected layer uses these features for classifying the input image into v
 Convolutional layers just "slide" the same filters across the input, so it can basically deal with input of an arbitrary spatial size. While Fully connected layers can only deal with input of a fixed size, because it requires a certain amount of parameters to "fully connect" the input and output.
 
 
-# ReLU (Rectified Linear Unit)
-Rectified Linear Unit is a non-linear operation. It is an element wise operation and replaces all negative pixel values in the feature map by zero. The rectifier function is an activation function f(x) = Max(0, x) . This function is used instead of a linear activation function to add non linearity to the network. This is used because it can be computed efficiently compared to more conventional activation functions like the sigmoid and hyperbolic tangent.  
+ 
 
 # GPU
 In 1980s, CPU was used for training a neural network. To speed up the training GPU's are used in Alexnet. A single GTX 580 GPU has only 3GB of memory, which limits the maximum size of the networks.We spread the net across two GPUs. Current GPUs are particularly well-suited because the work can be done parallely.  
@@ -85,6 +81,4 @@ The second form of data augmentation consists of altering the intensities of the
 Dropout consists of setting to zero the output of each hidden neuron with probability 0.5. The neurons which are “dropped out” in this way do not contribute to the forward pass and do not participate in back propagation. Dropout is used in the first two fully-connected layers. Without dropout, our network exhibits substantial overfitting.  
 https://medium.com/academic-origami/imagenet-classification-with-deep-convolutional-neural-networks-da7cea972cb7 
 
-# Stochastic gradient descent
-This is to find minimum or maximum by iteration. The stochastic process depends on the examples randomly picked at each iteration. Trained models using stochastic gradient descent with batch size 128, momentum 0.9, and weight decay of 0.0005.    
 
