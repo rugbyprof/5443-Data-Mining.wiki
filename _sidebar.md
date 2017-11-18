@@ -6,6 +6,7 @@
 * [[ILSVRC]]
 * [[Pooling]]
      * [[Max-Pooling]]
+     * [[Average-Pooling]]
 
 * [[Convergence]]
 * [[Normalized Initialization]]
