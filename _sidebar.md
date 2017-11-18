@@ -3,6 +3,7 @@
 * [[Convolutional Neural Net]]
     * [[Convolutions]]
 * [[ILSVRC]]
+* [[MNIST]]
 * [[Convergence]]
 * [[Normalized Initialization]]
 * [[etc]]
