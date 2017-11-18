@@ -3,6 +3,7 @@
 * [[Convolutional Neural Net]]
     * [[Convolutions]]
     * [[ReLU]]
+    * [[Fully connected layers]]
 * [[ILSVRC]]
 * [[Pooling]]
      * [[Max-Pooling]]
