@@ -8,7 +8,7 @@
 * [[Convergence]]
 * [[Normalized Initialization]]
 * [[etc]]
-* [[try]]
+* [[Activation Function]]
 * [[Network Depth]]
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
