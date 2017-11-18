@@ -2,10 +2,11 @@
 
 * [[Convolutional Neural Net]]
     * [[Convolutions]]
+    * [[ReLU]]
 * [[ILSVRC]]
 * [[Pooling]]
      * [[Max-Pooling]]
-* [[ReLU]]
+
 * [[Convergence]]
 * [[Normalized Initialization]]
 * [[etc]]
