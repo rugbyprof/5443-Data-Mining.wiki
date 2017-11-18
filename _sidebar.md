@@ -3,7 +3,7 @@
 * [[Convolutional Neural Net]]
     * [[Convolutions]]
 * [[ILSVRC]]
-* [[MNIST]]
+* [[Max-Pooling]]
 * [[Convergence]]
 * [[Normalized Initialization]]
 * [[etc]]
