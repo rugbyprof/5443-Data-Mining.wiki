@@ -67,4 +67,5 @@ The second form of data augmentation consists of altering the intensities of the
 Dropout consists of setting to zero the output of each hidden neuron with probability 0.5. The neurons which are “dropped out” in this way do not contribute to the forward pass and do not participate in back propagation. Dropout is used in the first two fully-connected layers. Without dropout, our network exhibits substantial overfitting.  
 https://medium.com/academic-origami/imagenet-classification-with-deep-convolutional-neural-networks-da7cea972cb7 
 
-
+## Result Classification
+![](https://www.google.com/search?q=imagenet+classification+with+deep+convolutional+neural+networks&rlz=1C1CHBF_enUS721US721&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj0ksDOnszXAhUMLyYKHfi2Ak4Q_AUICygC&biw=1366&bih=662#imgrc=8ucDOJnO1DS9JM:)
