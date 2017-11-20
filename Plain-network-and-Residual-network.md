@@ -8,6 +8,6 @@ To convert the plain model to the residual version, shortcut connections are add
 2. The shortcut is used to match dimensions utilizing 1x1 convolution.
 
 (https://wiki.tum.de/display/lfdv/Deep+Residual+Networks?focusedCommentId=25007202#comment-25007202)
-![](![](https://wiki.tum.de/display/lfdv/Deep+Residual+Networks?preview=/22578294/25014976/resnetgro%C3%9F.png))
+![](https://wiki.tum.de/download/attachments/22578294/resnetgro%C3%9F.png?version=1&modificationDate=1486469977847&api=v2)
 
  
