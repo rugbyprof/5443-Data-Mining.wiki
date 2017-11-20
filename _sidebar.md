@@ -27,3 +27,16 @@
     * [[Components of STN]]
     * [[Goal of STN]]
 * [[Region based CNN's]]
+    * [[Region of Interest]]
+    * [[Region proposal Algorithm]]
+    * [[Sliding Window]]
+    * [[Selective search]]
+    * [[Support Vector Machines(SVM)]]
+    * [[PASCAL VOC Challenge]]
+    * [[Caffe (software)]]
+    * [[Intersection over Union(IoU)]]
+    * [[histogram of oriented gradients (HOG)]]
+    * [[scale-invariant feature transform (SIFT )]]
+    * [[Neocognitron]]
+  
+
