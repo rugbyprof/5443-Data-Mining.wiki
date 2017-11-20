@@ -17,10 +17,11 @@ The generative model then creates data based on information from the trained dis
 ### GAN Model:
  ![Generative Adversarial Network concept](https://raw.githubusercontent.com/StevOK/DataMining-Kundert/master/0_Mwpzq1rqmc-2LJsx_.jpg)
 
-### Training the model:
-* Optimize D (without training G) to predict real data as real
-* Create fake data with G and train D to predict them as fake
-* Use predictions from D to train G to fool D
+### Training the model
+Let _D_ be the discriminative model, and _G_ be the generative model. Then:
+* Optimize _D_ (without training _G_) to predict real data as real
+* Create fake data with _G_ and train _D_ to predict them as fake
+* Use predictions from _D_ to train _G_ to fool _D_
 * Repeat steps 1-3 for several epochs
 * Stop once generated data converges to real data
 
@@ -37,4 +38,3 @@ The generative model then creates data based on information from the trained dis
 * Model has learned that not everything fits into the real data distribution
 * Can be used as a feature extractor
 * Can predict future (such as next frame in a video)
-
