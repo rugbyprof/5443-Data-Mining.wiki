@@ -16,7 +16,7 @@
    * [[ILSVRC]]
    * [[Convolution layer]]
    * [[Pooling layer]]
-   * [[Fully connected layer]]
+   * [[Fully connected layers]]
    * [[ReLU]]
 * [[Generating Image Descriptions]]
 * [[Spatial Transformer Networks]]
