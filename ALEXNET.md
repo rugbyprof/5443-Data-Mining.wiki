@@ -1,8 +1,5 @@
 # Imagenet
-ImageNet  project was started in 2007. This project downloaded billion images from internet and labeled by human using Amazon’s Mechanical Turk crowd-sourcing tool. This dataset has over 15 million labeled high-resolution images belonging to roughly 22,000 categories. ImageNet is an ongoing research effort to provide researchers around the world an easily accessible image database.  
-
-# ILSVRC (ImageNet Large-Scale Visual Recognition Challenge)
-ILSVRC is an annual competition held in 2012. This uses a subset of ImageNet with roughly 1000 images in each of 1000 categories. They used 1.2 million training images, 50,000 validation images, and 150,000 testing images.  
+ImageNet  project was started in 2007. This project downloaded billion images from internet and labeled by human using Amazon’s Mechanical Turk crowd-sourcing tool. This dataset has over 15 million labeled high-resolution images belonging to roughly 22,000 categories. ImageNet is an ongoing research effort to provide researchers around the world an easily accessible image database.   
 
 ### Top-1 error
 This makes the top one guess about the image label.
@@ -16,8 +13,6 @@ As the dataset contains variable resolution images but system requires a constan
 AlexNet is the first deep architecture which was introduced by one of the pioneers in deep learning – Geoffrey Hinton and his colleagues. This is the name of a convolutional neural network, which was originally written in CUDA to run with GPU support. Alexnet won the difficult ImageNet Large Scale Visual Recognition Challenge (ILSVRC) in 2012 by a large margin which was a significant breakthrough.  
 https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf
 
-# Convolution layers
-Convolution layers extracts the features from the input image. We apply convolution layer in two dimensions that is the width and height of the image. The input image, has a total of three matrices of pixels one matrix each for the red, blue and green color channels. The convolution kernel, a single matrix of floating point numbers.  The output of the kernel is the altered image which is called a feature map.  
 
 ### Stride 
 Stride is the number of pixels by which we slide our filter matrix over the input matrix. When the stride is 1 then we move the filters one pixel at a time. When the stride is 2, then the filters jump 2 pixels at a time as we slide them around. Having a larger stride will produce smaller feature maps.  
@@ -34,16 +29,7 @@ output size = (N – F)/S + 1, where N=size of original image, F= size of filter
 Given, image Size: 227 x 227 x 3 and 96 filters of size 11x11 with stride of 4 and padding 0.
 output size = (227-11)/4 + 1 = 55 is the size of the outcome. 
 
-https://www.analyticsvidhya.com/blog/2016/04/deep-learning-computer-vision-introduction-convolution-neural-networks/ 
-
-# Pooling layer
-The function of Pooling is to reduce the spatial size of the input representation by retaining most important information. 
-Pooling makes the input representations smaller and more manageable.Pooling has different types such as Max Pooling, Average Pooling, Sum Pooling.  
-               
-# Fully-Connected layers
-Fully-Connected layer implies that every neuron in the previous layer is connected to every neuron on the next layer. 
-High-level features of the input image are derived from the outputs of convolutional and pooling layers.
-Fully Connected layer uses these features for classifying the input image into various classes based on the training dataset. this is the cheap way of learning non-linear combinations of these features.  
+https://www.analyticsvidhya.com/blog/2016/04/deep-learning-computer-vision-introduction-convolution-neural-networks/  
 
 ## Difference between a convolution layer and a fully-connected layer
 Convolutional layers just "slide" the same filters across the input, so it can basically deal with input of an arbitrary spatial size. While Fully connected layers can only deal with input of a fixed size, because it requires a certain amount of parameters to "fully connect" the input and output.
