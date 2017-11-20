@@ -41,4 +41,7 @@
     * [[scale-invariant feature transform (SIFT )]]
     * [[Neocognitron]]
   
-
+* [[Generative Adversarial Networks]]
+    * [[Convolutional Neural Networks]]
+    * [[Backpropagation]]
+  
