@@ -18,6 +18,7 @@
 * [[Microsoft ResNet]]
 * [[ZF Net]]
 * [[Alexnet]]
+   * [[Architecture of Alexnet]]
 * [[Generating Image Descriptions]]
 * [[Spatial Transformer Networks]]
     * [[Affine Transformation]]
