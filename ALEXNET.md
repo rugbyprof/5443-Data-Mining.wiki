@@ -1,4 +1,4 @@
-![](http://3.bp.blogspot.com/-_Ebw6JKXeR8/UUXiSWD447I/AAAAAAAAjRk/coecicz_kfg/s1600/imageclassnet.png)# Imagenet
+# Imagenet
 ImageNet  project was started in 2007. This project downloaded billion images from internet and labeled by human using Amazon’s Mechanical Turk crowd-sourcing tool. This dataset has over 15 million labeled high-resolution images belonging to roughly 22,000 categories. ImageNet is an ongoing research effort to provide researchers around the world an easily accessible image database.   
 
 ### Top-1 error
@@ -68,4 +68,4 @@ Dropout consists of setting to zero the output of each hidden neuron with probab
 https://medium.com/academic-origami/imagenet-classification-with-deep-convolutional-neural-networks-da7cea972cb7 
 
 ## Result Classification
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjBga7doszXAhXJj1QKHYFKA_wQjRwIBw&url=https%3A%2F%2Fcacm.acm.org%2Fmagazines%2F2017%2F6%2F217745-imagenet-classification-with-deep-convolutional-neural-networks%2Ffulltext&psig=AOvVaw2Sawh1_TEaelOQvVsoHOY_&ust=1511236987530295)
+![](http://3.bp.blogspot.com/-_Ebw6JKXeR8/UUXiSWD447I/AAAAAAAAjRk/coecicz_kfg/s1600/imageclassnet.png)
