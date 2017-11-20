@@ -1,0 +1,2 @@
+### VGG net
+VGG network is characterized by its simplicity, using only 3×3 convolutional layers stacked on top of each other in increasing depth. Reducing volume size is handled by max pooling.The two major drawbacks with VGGNet is it is painfully slow to train and the network architecture weights themselves are quite large. 
