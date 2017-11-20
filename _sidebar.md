@@ -1,4 +1,4 @@
-**Machine Learning Terms**
+* **Machine Learning Terms**
 * [[Convolutions]]
 * [[Pooling]]
      * [[Max-Pooling]]
@@ -12,7 +12,7 @@
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
 
-   [[Vanishing/exploding gradient]]
+  *  [[Vanishing/exploding gradient]]
 * [[ZF Net]]
 * [[Alexnet]]
    * [[ILSVRC]]
