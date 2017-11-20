@@ -13,6 +13,8 @@
 * [[Microsoft ResNet]]
 
   *  [[Vanishing/exploding gradient]]
+
+  * [[Overfitting]]
 * [[ZF Net]]
 * [[Alexnet]]
    * [[ILSVRC]]
