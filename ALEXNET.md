@@ -68,4 +68,4 @@ Dropout consists of setting to zero the output of each hidden neuron with probab
 https://medium.com/academic-origami/imagenet-classification-with-deep-convolutional-neural-networks-da7cea972cb7 
 
 ## Result Classification
-![](https://www.google.com/search?q=imagenet+classification+with+deep+convolutional+neural+networks&rlz=1C1CHBF_enUS721US721&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj0ksDOnszXAhUMLyYKHfi2Ak4Q_AUICygC&biw=1366&bih=662#imgrc=8ucDOJnO1DS9JM:)
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjBga7doszXAhXJj1QKHYFKA_wQjRwIBw&url=https%3A%2F%2Fcacm.acm.org%2Fmagazines%2F2017%2F6%2F217745-imagenet-classification-with-deep-convolutional-neural-networks%2Ffulltext&psig=AOvVaw2Sawh1_TEaelOQvVsoHOY_&ust=1511236987530295)
