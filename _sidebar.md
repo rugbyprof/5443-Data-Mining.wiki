@@ -1,5 +1,5 @@
 **Machine Learning Terms**
-
+* [[Convolutions]]
 * [[Pooling]]
      * [[Max-Pooling]]
      * [[Average-Pooling]]
