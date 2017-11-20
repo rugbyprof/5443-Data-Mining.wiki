@@ -1,0 +1,2 @@
+The function of Pooling is to reduce the spatial size of the input representation by retaining most important information. 
+Pooling makes the input representations smaller and more manageable.Pooling has different types such as Max Pooling, Average Pooling, Sum Pooling.  
