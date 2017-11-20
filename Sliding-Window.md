@@ -1,0 +1,2 @@
+### Sliding Window
+In the context of computer vision , a sliding window is rectangular region of fixed width and height that “slides” across an image.For each of these windows, we would normally take the window region and apply an image classifier to determine if the window has an object that interests us.
