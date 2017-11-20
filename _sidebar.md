@@ -17,6 +17,7 @@
   * [[Overfitting]]
 
    * [[Plain network and Residual network]]
+  * [[VGG net]]
 * [[ZF Net]]
 * [[Alexnet]]
    * [[ILSVRC]]
