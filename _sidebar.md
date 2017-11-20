@@ -15,6 +15,8 @@
   *  [[Vanishing/exploding gradient]]
 
   * [[Overfitting]]
+
+   * [[Plain network and Residual network]]
 * [[ZF Net]]
 * [[Alexnet]]
    * [[ILSVRC]]
