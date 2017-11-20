@@ -1,5 +1,5 @@
 ### Generative Adversarial Network
-A generative adversarial network a an artificial intelligence algorithm that pits two neural networks, a **generative model** and a **discriminative model**, against each other to create data that is similar to data provided to the network.
+A generative adversarial network an artificial intelligence algorithm that pits two neural networks, a **generative model** and a **discriminative model**, against each other to create data that is similar to data provided to the network.
 ### Discriminative Model
 A discriminative model learns a function that maps the input data to some desired output class label. The discriminative model in an adversarial net is a **convolutional neural network**. The discriminative model receives samples from both the generative model and real training data.
 ### Convolutional Neural Network
@@ -16,25 +16,25 @@ Both models are trained using backpropagation and dropout algorithms.
 The generative model then creates data based on information from the trained discriminative model.
 ### GAN Model:
  ![Generative Adversarial Network concept](https://raw.githubusercontent.com/StevOK/DataMining-Kundert/master/0_Mwpzq1rqmc-2LJsx_.jpg)
-Training the model:
- 
-	Optimize D (without training G) to predict real data as real
-	Create fake data with G and train D to predict them as fake
-	Use predictions from D to train G to fool D
-	Repeat steps 1-3 for several epochs
-	Stop once generated data converges to real data
 
-Advantages:
-	No need for Markov chains
-	No inference needed during learning
-	Wide variety of functions can be incorporated in to the model
-	Very sharp looking results
-Disadvantages:
-	No explicit representation of how good data is
-	Training of D and G must be closely synchronized
-Importance:
-	No longer get “false positive” from the discriminative model when fed random noise
-	Model has learned that not everything fits into the real data distribution
-	Can be used as a feature extractor
-	Can predict future (such as next frame in a video)
+### Training the model:
+* Optimize D (without training G) to predict real data as real
+* Create fake data with G and train D to predict them as fake
+* Use predictions from D to train G to fool D
+* Repeat steps 1-3 for several epochs
+* Stop once generated data converges to real data
+
+### Advantages:
+* No need for Markov chains
+* No inference needed during learning
+* Wide variety of functions can be incorporated in to the model
+* Very sharp looking results
+### Disadvantages:
+* No explicit representation of how good data is
+* Training of D and G must be closely synchronized
+### Importance:
+* No longer get “false positive” from the discriminative model when fed random noise
+* Model has learned that not everything fits into the real data distribution
+* Can be used as a feature extractor
+* Can predict future (such as next frame in a video)
 
