@@ -1,0 +1,2 @@
+### Region proposal Algorithm
+Region proposal algorithms identify prospective objects in an image using segmentation. In segmentation, we group adjacent regions which are similar to each other based on some criteria such as color, texture etc
