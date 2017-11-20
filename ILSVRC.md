@@ -2,6 +2,7 @@ The **_ImageNet Large Scale Visual Recognition Challenge_** evaluates algorithms
 
 
 
-
 <sup>**References:**</sup><br>
 <sup>Source: http://www.image-net.org/challenges/LSVRC/</sup>
+
+ILSVRC is an annual competition held in 2012. Alexnet uses a subset of ImageNet with roughly 1000 images in each of 1000 categories. They used 1.2 million training images, 50,000 validation images, and 150,000 testing images.  
