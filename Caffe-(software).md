@@ -1,0 +1,2 @@
+### Caffe (software)
+Caffe is a deep learning framework, originally developed at UC Berkeley.Caffe supports many different types of deep learning architectures geared towards image classification and image segmentation. It supports CNN, RCNN, LSTM and fully connected neural network designs.
