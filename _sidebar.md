@@ -11,6 +11,8 @@
 * [[Network Depth]]
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
+
+   [[Vanishing/exploding gradient]]
 * [[ZF Net]]
 * [[Alexnet]]
    * [[ILSVRC]]
