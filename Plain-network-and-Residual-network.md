@@ -7,6 +7,7 @@ To convert the plain model to the residual version, shortcut connections are add
 1. The shortcut still performs identity mapping with zero padding to increasing the dimensions or
 2. The shortcut is used to match dimensions utilizing 1x1 convolution.
 
+(https://wiki.tum.de/display/lfdv/Deep+Residual+Networks?focusedCommentId=25007202#comment-25007202)
 ![](![](https://wiki.tum.de/display/lfdv/Deep+Residual+Networks?preview=/22578294/25014976/resnetgro%C3%9F.png))
 
  
