@@ -1,10 +1,5 @@
 **Machine Learning Terms**
 
-* [[Convolutional Neural Net]]
-    * [[Convolutions]]
-    * [[ReLU]]
-    * [[Fully connected layers]]
-* [[ILSVRC]]
 * [[Pooling]]
      * [[Max-Pooling]]
      * [[Average-Pooling]]
@@ -18,6 +13,10 @@
 * [[Microsoft ResNet]]
 * [[ZF Net]]
 * [[Alexnet]]
+   * [[ILSVRC]]
+   * [[Convolution layer]]
+   * [[Pooling layer]]
+   * [[Fully connected layer]]
    * [[ReLU]]
 * [[Generating Image Descriptions]]
 * [[Spatial Transformer Networks]]
