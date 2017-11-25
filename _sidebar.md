@@ -19,6 +19,7 @@
    * [[Plain network and Residual network]]
   * [[VGG net]]
 * [[ZF Net]]
+   * [[Deconvolution Network]]
 * [[Alexnet]]
    * [[ILSVRC]]
    * [[Convolution layer]]
