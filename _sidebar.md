@@ -20,6 +20,10 @@
   * [[VGG net]]
 * [[ZF Net]]
    * [[Deconvolution Network]]
+   * [[Unpooling]]
+   * [[Rectification]]
+   * [[Filtering]]
+
 * [[Alexnet]]
    * [[ILSVRC]]
    * [[Convolution layer]]
