@@ -20,9 +20,9 @@
   * [[VGG net]]
 * [[ZF Net]]
    * [[Deconvolution Network]]
-   * [[Unpooling]]
-   * [[Rectification]]
-   * [[Filtering]]
+   * [[Basic Operations in Deconvolution Networks]]
+   * [[Dropout]]
+   * [[Stochastic Gradient Descent]]
 
 * [[Alexnet]]
    * [[ILSVRC]]
