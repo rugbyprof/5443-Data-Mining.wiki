@@ -7,4 +7,4 @@ The convnet uses relu non-linearities, which rectify the feature maps thus ensur
 ## Filtering:
 The convnet uses learned filters to convolve the feature maps from the previous layer. To invert this, the de conv net uses transposed versions of the same filters, but applied to the rectified maps, not the output of the layer beneath. In practice this means flipping each filter vertically and horizontally.
 
-![](https://www.google.com/search?q=deconvnet+layer+attached+to+convnet+layer&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjpqcTvhtvXAhWvk-AKHYZOAO4Q_AUICigB&biw=1536&bih=759#imgrc=0781LR62i7lynM:)
+![](https://www.google.com/searchq=deconvnet+layer+attached+to+convnet+layer&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjpqcTvhtvXAhWvk-AKHYZOAO4Q_AUICigB&biw=1536&bih=759#imgrc=0781LR62i7lynM:)
