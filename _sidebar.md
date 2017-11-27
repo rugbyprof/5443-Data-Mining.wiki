@@ -6,7 +6,6 @@
 
 * [[Convergence]]
 * [[Normalized Initialization]]
-* [[etc]]
 * [[Activation Function]]
 * [[Network Depth]]
 * [[GoogleNet]]
