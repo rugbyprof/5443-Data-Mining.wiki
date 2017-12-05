@@ -1,0 +1,1 @@
+Region convolutional neural network. A form of neural network that identifies objects in images by extracting different regions of the image and then passing them all into a large convolution neural network which classifies each of the regions.
