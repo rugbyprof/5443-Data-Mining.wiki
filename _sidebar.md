@@ -11,7 +11,7 @@
 * [[GoogleNet]]
 * [[Microsoft ResNet]]
 
-  *  [[Vanishing/exploding gradient]]
+  *  [[Vanishing / exploding gradient]]
 
   * [[Overfitting]]
 
