@@ -1,0 +1,1 @@
+Markov network or undirected graphical model is a set of random variables having a Markov property described by an undirected graph. In other words, a random field is said to be Markov random field if it satisfies Markov properties. Pairwise Markov property, Local Markov property, Global Markov property. https://en.wikipedia.org/wiki/Markov_random_field
