@@ -1,0 +1,1 @@
+Amazon Mechanical Turk (MTurk) is a crowdsourcing Internet marketplace enabling individuals and businesses to coordinate the use of human intelligence to perform tasks that computers are currently unable to do. It is one of the sites of Amazon Web Services, and is owned by Amazon. https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk
