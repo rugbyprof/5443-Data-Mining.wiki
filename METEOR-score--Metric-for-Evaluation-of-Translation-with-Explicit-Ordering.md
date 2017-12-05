@@ -1,0 +1,1 @@
+This a metric for the evaluation of machine translation output. The metric is based on the harmonic mean of unigram precision and recall, with recall weighted higher than precision. It also has several features that are not found in other metrics, such as stemming and synonymy matching, along with the standard exact word matching. https://en.wikipedia.org/wiki/METEOR
