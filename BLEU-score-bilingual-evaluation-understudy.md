@@ -1,0 +1,1 @@
+This an algorithm for evaluating the quality of text which has been machine-translated from one natural language to another. Quality is considered to be the correspondence between a machine's output and that of a human. https://en.wikipedia.org/wiki/BLEU
