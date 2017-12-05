@@ -36,6 +36,7 @@
     * [[Deep RNNs]]
     * [[Multimodal RNN]]
     * [[Recursive Neural Network]]
+    * [[CNN (convolutional neural network)]]
 
 * [[Spatial Transformer Networks]]
     * [[Affine Transformation]]
