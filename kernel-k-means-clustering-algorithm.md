@@ -10,7 +10,7 @@ Let  X = {a1, a2, a3, ..., an} be the set of data points and 'c' be the number o
 
 ![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273572377840/kernel-k-means-clustering-algorithm/kernel1.JPG)
 
-where,  
+where，
 
                   cth cluster is denoted by πc.
 
@@ -20,7 +20,8 @@ where,
 
                  Ф(ai). Ф(aj) = exp- (||ai - aj||)*q for gaussian kernel.
 
-                                      = (c + ai.aj)^d for polynomial kernel.  
+                               = (c + ai.aj)^d for polynomial kernel.  
+
 
 3) Assign data point to that cluster center whose distance is minimum.
 
