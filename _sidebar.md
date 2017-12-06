@@ -11,6 +11,7 @@
 * [[GoogleNet]]
   *  [[CNN]]
   *  [[ReLu]]
+  *  [[Feature Map]]
 
 * [[Microsoft ResNet]]
 
