@@ -28,6 +28,7 @@ where，
 4) Until data points are re-assigned repeat from step 2).
 
 ![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273875352533/kernel-k-means-clustering-algorithm/kernel_fif_1.jpg)
+
 Fig I: Result obtained by applying Gaussian Kernel k-means with 'q' =10
 
 ```ruby
