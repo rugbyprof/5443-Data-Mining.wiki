@@ -50,7 +50,9 @@ Let  X = {x1, x2, x3 ..., xn} be the set of data points and V = {v1, v2, v3 ...,
 ```ruby
 Advantages
 1) Gives best result for overlapped data set and comparatively better then k-means algorithm.
-2) Unlike k-means where data point must exclusively belong to one cluster center here data point is assigned membership to each cluster center as a result of which data point may belong to more then one cluster center.
+2) Unlike k-means where data point must exclusively belong to one cluster center here data point
+   is assigned membership to each cluster center as a result of which data point may belong to more 
+   then one cluster center.
 
 Disadvantages
 1) Apriori specification of the number of clusters.
