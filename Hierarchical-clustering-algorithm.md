@@ -22,7 +22,7 @@ This way we go on grouping the data until one cluster is formed. Now on the basi
 
 
 
-Algorithmic steps for Agglomerative Hierarchical clustering 
+**Algorithmic steps for Agglomerative Hierarchical clustering **
 
 Let  X = {x1, x2, x3, ..., xn} be the set of data points.
 
@@ -38,7 +38,7 @@ Let  X = {x1, x2, x3, ..., xn} be the set of data points.
 Divisive Hierarchical clustering - It is just the reverse of Agglomerative Hierarchical approach.
 
 
-
+```ruby
 Advantages
 
 1) No apriori information about the number of clusters required.
@@ -64,3 +64,4 @@ Disadvantages
 4) No objective function is directly minimized
 
 5) Sometimes it is difficult to identify the correct number of clusters by the dendogram.
+```
