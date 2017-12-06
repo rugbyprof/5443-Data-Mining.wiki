@@ -7,3 +7,9 @@ it's one of the activation function in Neural Networks
 <sup>**References:**</sup><br>
 <sup>Source: https://github.com/Kulbear/deep-learning-nano-foundation/wiki/ReLU-and-Softmax-Activation-Functions#rectified-linear-units</sup>
 <br><sup>Source: http://brohrer.github.io/how_convolutional_neural_networks_work.html</sup>
+
+
+### ReLU
+Most recent deep learning networks use rectified linear units (ReLUs) for the hidden layers. A rectified linear unit has output 0 if the input is less than 0, and raw output otherwise. That is, if the input is greater than 0, the output is equal to the input. ReLUs' machinery is more like a real neuron in your body. One way ReLUs improve neural networks is by speeding up training.
+The ReLU function is f(x)=max(0,x).f(x)=max(0,x).
+
