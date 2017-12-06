@@ -23,3 +23,27 @@ In fuzzy clustering, each data point can have membership to multiple clusters. B
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Example_3.jpg/375px-Example_3.jpg)
 
 As one can see, the middle data point belongs to cluster A and cluster B. the value of 0.3 is this data point's membership coefficient for cluster A
+
+```ruby
+### Algorithmic steps for Fuzzy c-means clustering
+
+Let  X = {x1, x2, x3 ..., xn} be the set of data points and V = {v1, v2, v3 ..., vc} be the set of centers.
+
+1) Randomly select ‘c’ cluster centers.
+
+2) Calculate the fuzzy membership 'µij' using:
+
+![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273050108083/fuzzy-c-means-clustering-algorithm/fuzzy1.bmp)                    
+
+3) Compute the fuzzy centers 'vj' using:
+                                                                         
+![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273048877001/fuzzy-c-means-clustering-algorithm/fuzzy2.bmp)
+
+4) Repeat step 2) and 3) until the minimum 'J' value is achieved or ||U(k+1) - U(k)|| < β.                            
+ where,        
+                              ‘k’ is the iteration step.  
+                              ‘β’ is the termination criterion between [0, 1]. 
+                              ‘U = (µij)n*c’ is the fuzzy membership matrix. 
+                              ‘J’ is the objective function.
+![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273877211822/fuzzy-c-means-clustering-algorithm/fuzzy.jpg)
+```
