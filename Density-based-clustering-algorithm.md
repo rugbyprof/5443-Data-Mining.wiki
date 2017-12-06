@@ -30,7 +30,5 @@ Disadvantages
 
 1) DBSCAN algorithm fails in case of varying density clusters.
 2) Fails in case of neck type of dataset
-![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1292862309625/density-based-clustering-algorithm/neck.jpg?height=236&width=320)
-
 3) Does not work well in case of high dimensional data.
 ```
