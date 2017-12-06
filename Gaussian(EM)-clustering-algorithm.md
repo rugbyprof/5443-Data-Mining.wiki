@@ -1,6 +1,6 @@
 This algorithm assumes apriori that there are 'n' Gaussian and then algorithm try to fits the data into the 'n' Gaussian by expecting the classes of all data point and then maximizing the maximum likelihood of Gaussian centers.
 
-**Algorithmic steps for Expectation Maximization(EM) clustering **
+### Algorithmic steps for Expectation Maximization(EM) clustering
 
 Let  X = {x1, x2, x3, ..., xn} be the set of data points
 
