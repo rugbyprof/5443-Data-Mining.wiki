@@ -24,7 +24,7 @@ In fuzzy clustering, each data point can have membership to multiple clusters. B
 
 As one can see, the middle data point belongs to cluster A and cluster B. the value of 0.3 is this data point's membership coefficient for cluster A
 
-```ruby
+
 ### Algorithmic steps for Fuzzy c-means clustering
 
 Let  X = {x1, x2, x3 ..., xn} be the set of data points and V = {v1, v2, v3 ..., vc} be the set of centers.
@@ -46,4 +46,3 @@ Let  X = {x1, x2, x3 ..., xn} be the set of data points and V = {v1, v2, v3 ...,
                               ‘U = (µij)n*c’ is the fuzzy membership matrix. 
                               ‘J’ is the objective function.
 ![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273877211822/fuzzy-c-means-clustering-algorithm/fuzzy.jpg)
-```
