@@ -45,6 +45,7 @@ Let  X = {x1, x2, x3 ..., xn} be the set of data points and V = {v1, v2, v3 ...,
                               ‘β’ is the termination criterion between [0, 1]. 
                               ‘U = (µij)n*c’ is the fuzzy membership matrix. 
                               ‘J’ is the objective function.
+
 ![](https://sites.google.com/site/dataclusteringalgorithms/_/rsrc/1273877211822/fuzzy-c-means-clustering-algorithm/fuzzy.jpg)
 
 ```ruby
