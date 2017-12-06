@@ -6,7 +6,7 @@
 
 ![](http://images.cnitblog.com/blog/573996/201311/15181807-bdd3782c84f249c5bef85378d372d3cd.png)
 
-###KMeans：
+### KMeans：
 1. Objective function：§Minimize the TSD
 2. Can be optimized by an EM algorithm.
           §E-step: assign points to clusters.
@@ -15,7 +15,7 @@
 3. Assumes spherical clusters with equal probability of a cluster.
 ###
 
-###GMM：
+### GMM：
 1. Objective function：§Maximize the log-likelihood.
 2. EM algorithm：
           §E-step: Compute posterior probability of membership.
