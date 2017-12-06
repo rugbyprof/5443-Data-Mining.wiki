@@ -9,6 +9,9 @@
 * [[Activation Function]]
 * [[Network Depth]]
 * [[GoogleNet]]
+  *  [[CNN]]
+  *  [[ReLu]]
+
 * [[Microsoft ResNet]]
 
   *  [[Vanishing / exploding gradient]]
