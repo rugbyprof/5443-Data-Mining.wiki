@@ -14,5 +14,6 @@ Most recent deep learning networks use rectified linear units (ReLUs) for the hi
 The ReLU function is f(x)=max(0,x).f(x)=max(0,x).
 
  Its limitation is that it should only be used within Hidden layers of a Neural Network Model. Another problem with ReLu is that some gradients can be fragile during training and can die. It can cause a weight update which will makes it never activate on any data point again. Simply saying that ReLu could result in Dead Neurons. To fix this problem another modification was introduced called Leaky ReLu to fix the problem of dying neurons. It introduces a small slope to keep the updates alive.
+(https://towardsdatascience.com/activation-functions-and-its-types-which-is-better-a9a5310cc8f)
 
 
